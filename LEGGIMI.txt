@@ -1,0 +1,25 @@
+SIMTURNI – versione PWA per iPhone
+
+CONTENUTO
+- index.html: app
+- app.js: logica e salvataggio locale
+- Nessuna funzione di ricerca o filtro: tutti i turni sono sempre visibili, raggruppati per simulatore
+- Simulatori inclusi: SubwaySim2 e CTS: Tram Simulator
+- manifest.webmanifest: configurazione installabile
+- sw.js: cache offline (versione aggiornata v3 per recepire le modifiche)
+- icons/: icone app
+
+COME PUBBLICARLA
+1. Estrai tutti i file mantenendo la struttura delle cartelle.
+2. Carica il CONTENUTO della cartella simturni_pwa su un hosting statico HTTPS (ad esempio GitHub Pages, Netlify o Cloudflare Pages).
+3. Apri l'indirizzo HTTPS pubblicato in Safari su iPhone.
+4. Tocca Condividi > Aggiungi alla schermata Home.
+5. Se appare l'opzione, attiva “Apri come app web”, quindi tocca Aggiungi.
+
+IMPORTANTE
+- Non aprire index.html direttamente dall'app File: per l'installazione e la cache offline serve un indirizzo HTTPS.
+- I dati dei turni sono salvati localmente sul dispositivo/browser. Non sono sincronizzati con altri dispositivi e non vengono caricati su un server.
+- Conserva una copia dei dati: cancellare i dati del sito o il browser può cancellare l'archivio locale.
+
+AGGIORNAMENTO
+Questa versione rimuove completamente il campo Cerca, i filtri Stato e Simulatore, il contatore filtrato e il pulsante Azzera filtri. Non vengono cancellati i dati locali: i turni continuano a essere salvati nel browser/dispositivo.
